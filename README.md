@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](HereditaryEvolutionAlgebras.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Unsolved Science PR #4993](https://img.shields.io/badge/Unsolved%20Science-PR%20%234993-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4993)
 
 Machine-checked Lean 4 formalization and resolution of **Question 12 (`q:hered`, Hereditary evolution algebras)** from:
 
