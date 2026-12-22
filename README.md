@@ -1,6 +1,6 @@
 # Hereditary Evolution Algebras (`arXiv:2610.22248`, Question 12, Lean 4)
 
-[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542788.svg)](https://doi.org/10.5281/zenodo.25542788)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](HereditaryEvolutionAlgebras.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Unsolved Science PR #4993](https://img.shields.io/badge/Unsolved%20Science-PR%20%234993-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4993)
@@ -49,3 +49,9 @@ Scope note: An intrinsic classification of all hereditary evolution algebras in 
 lean HereditaryEvolutionAlgebras.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542788](https://doi.org/10.5281/zenodo.25542788)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542787](https://doi.org/10.5281/zenodo.25542787)
+- **Zenodo Record:** https://zenodo.org/record/25542788

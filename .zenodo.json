@@ -1,0 +1,28 @@
+{
+  "title": "Formal Resolution of Question 12 (arXiv:2610.22248): Hereditary Evolution Algebras, Closure Obstructions, Graph Detection, and Ideal-Heredity",
+  "description": "<p>This work resolves the closure, graph-detection, ideal, and low-dimensional subquestions of Question 12 (<em>Hereditary evolution algebras</em>; FORM-20857) from I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em> (arXiv:2610.22248, 2026). An evolution <em>K</em>-algebra is hereditary if every subalgebra is an evolution algebra, and ideal-hereditary if every ideal is; Question 12 asks about graph detection, direct sums, tensor products, ideals, and characterization. (An intrinsic classification in dimension <em>n</em> ≥ 4 remains open.)</p><p>Over any field <em>K</em>, we prove: (1) neither heredity nor ideal-heredity is preserved by direct sums (<em>A</em>₂ is hereditary, yet <em>A</em>₂ ⊕ <em>A</em>₂ has a 3-dimensional non-evolution ideal) or tensor products, even for indecomposable and simple factors (<em>A</em>₂ ⊗ <em>C</em>₂ has a 3-dimensional non-evolution ideal); (2) graph detection has a sharp dichotomy: negative for |<em>K</em>| ≥ 3 (minimal dimension 3) and trivially positive for |<em>K</em>| = 2; (3) ideal-heredity is strictly weaker than heredity, separated in minimal dimension 4 over every field by an explicit algebra <em>E</em>₄; and (4) every evolution algebra of dimension ≤ 2 and every perfect evolution algebra of any dimension is hereditary, while for char <em>K</em> ≠ 2 in dimension 3 heredity, ideal-heredity, and <em>E</em>² being an evolution algebra are equivalent (both reverse implications fail in dimension 4).</p><p>All 11 main theorems are formalized in <code>HereditaryEvolutionAlgebras.lean</code> (2,829 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only standard axioms, paired with a stdlib-only Python verifier (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/hereditary-evolution-algebras-q12-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "hereditary evolution algebras",
+    "ideal-heredity",
+    "subalgebras",
+    "directed graphs",
+    "non-associative algebras"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
